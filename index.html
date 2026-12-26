@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>קבר יוסף הצדיק וקברי הצדיקים בארה״ק - אתר המידע | ׳דורשי יחוּדך׳</title>
+<meta name="description" content="אתר המידע והחדשות על קבר יוסף הצדיק בשכם ועל קברי הצדיקים בארץ הקודש: לוח כניסות, כתבות, מקומות קדושים וגלריית תמונות.">
+<link rel="icon" href="assets/logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <a class="brand" href="#/">
+    <span class="logo-wrap"><img class="logo-back" src="assets/dorshei-logo.jpg" alt="דורשי יחודך"><img class="logo-front" src="assets/logo-square.png" alt="לוגו האתר"></span>
+    <span class="brand-text"><strong>קבר יוסף הצדיק וקברי הצדיקים בארה״ק</strong><small>אתר המידע | ׳דורשי יחוּדך׳</small></span>
+  </a>
+  <nav class="topnav">
+    <a href="#/news">חדשות</a><a href="#/places">מקומות קדושים</a><a href="#/entries">כניסות קרובות</a><a href="#/gallery">גלריה</a><a href="#/about">אודות</a><a class="donate-link" href="#/donate">תרומה</a>
+  </nav>
+  <div class="mast-actions">
+    <button id="searchBtn" aria-label="חיפוש">חיפוש</button>
+    <button id="menuBtn" aria-label="תפריט">תפריט</button>
+  </div>
+</header>
+<div class="ticker"><span class="ticker-label">מבזקים</span><div class="ticker-rail" id="ticker"></div></div>
+<main id="app"></main>
+<footer>
+  <div class="foot-brand"><span class="logo-wrap small"><img class="logo-back" src="assets/dorshei-logo.jpg" alt=""><img class="logo-front" src="assets/logo-square.png" alt=""></span>
+  <div><strong>קבר יוסף הצדיק וקברי הצדיקים בארה״ק</strong><br>אתר המידע | ׳דורשי יחוּדך׳</div></div>
+  <nav class="foot-nav">
+    <a href="#/news">חדשות ועדכונים</a><a href="#/places">מקומות קדושים</a><a href="#/entries">לוח כניסות</a><a href="#/gallery">גלריה</a><a href="#/tags">תגיות</a><a href="#/about">אודות</a><a href="#/donate">תרומה</a>
+  </nav>
+  <p class="foot-note">עמותת ׳דורשי יחוּדך׳ — הקרן להנצחת השבטים ויוסף הצדיק · kever-yosef.org</p>
+</footer>
+<nav class="bottomnav">
+  <a href="#/" data-nav="home">בית</a><a href="#/news" data-nav="news">חדשות</a><a href="#/places" data-nav="places">מקומות</a><a href="#/entries" data-nav="entries">כניסות</a><button id="moreBtn">עוד</button>
+</nav>
+<div id="menu" class="menu" hidden></div>
+<div id="search" class="sheet" hidden></div>
+<div id="lightbox" class="lightbox" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
